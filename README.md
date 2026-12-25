@@ -34,3 +34,9 @@ Agents write most of my code, but I do my creative writing without AI, and I sho
 ### Say hello
 
 I live on the Asturian coast, in the north of Spain, with my wife and our dogs, Lua and Maui. You can write to me in English or Spanish at [hola@mff.io](mailto:hola@mff.io), or find me on [LinkedIn](https://linkedin.com/in/miguelff) and [X](https://x.com/ThisIsFernandez).
+
+<p>
+  <img src="assets/miguel-forest.jpg" width="32.5%" alt="Miguel grinning from under a gold emergency blanket in a pine forest">
+  <img src="assets/miguel-surf.jpg" width="32.5%" alt="Surfing a small breaking wave in a black wetsuit, one arm in the air">
+  <img src="assets/miguel-sunset.jpg" width="32.5%" alt="Silhouette of Miguel and a dog on a rock above a lake at sunset">
+</p>
