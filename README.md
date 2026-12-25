@@ -9,7 +9,7 @@
 
 I build software where agents do most of the work, and my job is to make sure it holds up in production.
 
-I started [Omnia](https://useomnia.com) with Daniel Espejo in 2025. People now ask AI chats what to buy, and Omnia helps brands influence how those systems perceive them.
+I started [Omnia](https://useomnia.com) with [Daniel Espejo](https://www.linkedin.com/in/danielespejo/) in 2025. People now ask AI chats what to buy, and Omnia helps brands influence how those systems perceive them.
 
 ### The work
 
