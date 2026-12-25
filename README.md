@@ -13,9 +13,11 @@ I started [Omnia](https://useomnia.com) with Daniel Espejo in 2025. People now a
 
 ### The work
 
+I work AI-first. Agents write all the code I ship and propose technical solutions too, so my job is now doing user research, deciding what to build, steering how it gets built, defining the guardrails and verification gates, and judging the outcome. It is also designing the systems that automate the software engineering process as much as possible, while keeping the quality high and staying close to what customers need and are willing to pay for.
+
 When I build a team, I look for people who adapt well to change, who are optimistic, who write and communicate clearly, and who have an affinity for the craft. I treat them as grown-ups, start with the battery of trust more than half full, and give them as much agency as they need. I believe my job as a CTO is to trust, challenge and support them, and also to lead by example, as an individual contributor close to the day-to-day work.
 
-With products, I like to start small and show them to people early. I barely write code by hand anymore, and I am still learning what that changes for me and for a team.
+With products, I like to start small and show them to people early, and I am still learning what working this way changes for me and for a team.
 
 Before Omnia I worked on query engines at [Prisma](https://www.prisma.io), cloud backends at [Hasura](https://hasura.io), real-time analytics at [Fastly](https://www.fastly.com), and backend and data infrastructure at [GitHub](https://github.com), which is where my background in distributed systems, concurrency and reliability comes from.
 
@@ -29,7 +31,7 @@ Mental models help less with the questions I keep asking myself outside of work,
 
 ### Making things
 
-Agents write most of my code, but I do my creative writing without AI, and I shoot black and white film. Working both ways has made me curious about what AI does to the creative process, and about how much of the making you can hand over before the result stops feeling like yours. If you are thinking about that too, I would like to hear from you.
+Agents write all my code, but I do my creative writing without AI, and I shoot black and white film. Working both ways has made me curious about what AI does to the creative process, and about how much of the making you can hand over before the result stops feeling like yours. If you are thinking about that too, I would like to hear from you.
 
 ### Say hello
 
